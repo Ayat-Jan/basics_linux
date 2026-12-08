@@ -1,0 +1,5 @@
+.DS_Store
+*.o
+09_Process_System_Calls/process
+10_File_System_Calls/file_operations
+10_File_System_Calls/sample.txt
